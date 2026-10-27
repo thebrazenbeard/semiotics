@@ -7,6 +7,8 @@ import sys
 from .engine import RegistryError, load_registry
 
 
+import utils.transport
+import utils.session
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="semiotics",
